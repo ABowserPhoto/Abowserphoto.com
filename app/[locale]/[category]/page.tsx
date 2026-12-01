@@ -123,6 +123,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       videos: baseService?.videos,
       beforeImage: baseService?.beforeImage,
       afterImage: baseService?.afterImage,
+      badge: service.badge,
     };
   });
 

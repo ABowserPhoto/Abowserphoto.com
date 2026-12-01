@@ -22,7 +22,7 @@ const germanCategoryCopy: Partial<
       title: string;
       subtitle: string;
       aboutText: string;
-      services?: Array<{ title: string; description: string }>;
+      services?: Array<{ title: string; description: string; badge?: string }>;
     }
   >
 > = {
@@ -68,7 +68,8 @@ Ich arbeite für Makler, Bauträger, Verwalter und Eigentümer. Neben Innen- und
       {
         title: "Digitales Homestaging",
         description:
-          "Leere Räume werden mit realistischem digitalem Mobiliar zum einladenden Zuhause.",
+          "Virtuell eingerichtete Bilder kennzeichnen wir sichtbar im Bild („Virtuell eingerichtet“). Wir verändern keine Bausubstanz: Wände, Fenster, Ausblicke oder Mängel werden weder hinzugefügt noch entfernt.",
+        badge: "Virtuell eingerichtet",
       },
       {
         title: "Premium Home Paket",
@@ -282,7 +283,7 @@ So bleibt Ihr Auftritt auf Instagram, LinkedIn und Co. regelmäßig, visuell sti
 
 function localizeServices(
   services: ServiceItem[],
-  overrides?: Array<{ title: string; description: string }>
+  overrides?: Array<{ title: string; description: string; badge?: string }>
 ): ServiceItem[] {
   if (!overrides?.length) return services;
   return services.map((service, index) => {
@@ -292,6 +293,7 @@ function localizeServices(
       ...service,
       title: override.title,
       description: override.description,
+      badge: override.badge ?? service.badge,
     };
   });
 }
