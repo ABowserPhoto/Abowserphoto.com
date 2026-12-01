@@ -33,6 +33,7 @@ type ServiceWithMedia = {
   videos?: { title: string; url: string }[];
   beforeImage?: string;
   afterImage?: string;
+  badge?: string;
 };
 
 type AboutData = {

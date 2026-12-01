@@ -17,6 +17,8 @@ export type ServiceItem = {
   videos?: VirtualTourItem[];
   beforeImage?: string;
   afterImage?: string;
+  /** Visible label on a virtually staged picture. */
+  badge?: string;
 };
 
 export type FAQItem = {
@@ -171,10 +173,11 @@ Before the day we get to know each other, with an engagement shoot if you like. 
       {
         title: "Digital Room Staging",
         description:
-          "Transform empty spaces into warm, inviting homes with hyper-realistic digital furniture and decor staging, helping buyers visualize the property's full potential.",
+          "Virtually staged pictures are labelled in the image (“Virtuell eingerichtet”). We do not change the building: walls, windows, views, and defects are neither added nor removed.",
         image: "/real-estate/services/digitales-homestaging.webp",
         beforeImage: "/real-estate/services/homestaging-vorher.webp",
         afterImage: "/real-estate/services/homestaging-nachher.webp",
+        badge: "Virtuell eingerichtet",
       },
       {
         title: "Premium Home package",
